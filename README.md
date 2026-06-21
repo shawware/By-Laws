@@ -47,6 +47,10 @@ python3 extract_bylaws.py --from-ocr=actual_output/raw_ocr.txt actual_output
 
 Upload the contents of `dist/` to any static web host.
 
+## Copyright
+
+Copyright &copy; 2026 [shawware](https://shawware.com.au "Software and services you can trust")
+
 ## License
 
 [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html)
