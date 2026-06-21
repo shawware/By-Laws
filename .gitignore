@@ -1,0 +1,23 @@
+# Tool files
+.env
+.claude
+.DS_Store
+
+# Generated output
+actual_output/
+dist/
+
+# Source PDF (large binary)
+*.pdf
+
+# Scratch files
+*.tgz
+*.txt
+
+# Old backups
+*.bak
+
+# Python virtualenv
+.venv/
+__pycache__/
+*.pyc
